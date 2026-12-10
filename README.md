@@ -1,3 +1,23 @@
+# Moved to caddy-plugins
+
+Development has moved to **[gsmlg-dev/caddy-plugins](https://github.com/gsmlg-dev/caddy-plugins)**.
+
+- New location: [dns/route53](https://github.com/gsmlg-dev/caddy-plugins/tree/main/dns/route53).
+- New Go package: `github.com/gsmlg-dev/caddy-plugins/dns/route53`.
+- Build instructions and maintained documentation: [plugin README](https://github.com/gsmlg-dev/caddy-plugins/blob/main/dns/route53/README.md).
+- The Caddy module ID and existing configuration names are preserved; update Go imports and xcaddy paths when switching.
+
+The new monorepo is currently **private** and requires access. This repository's
+existing source, tags and history remain available as historical references.
+Please use the new repository for further development.
+
+This notice applies to the GSMLG fork. The upstream project remains
+[caddy-dns/route53](https://github.com/caddy-dns/route53).
+
+---
+
+## Historical README
+
 # Route53 module for Caddy
 
 This package contains a DNS provider module for [Caddy](https://github.com/caddyserver/caddy).
